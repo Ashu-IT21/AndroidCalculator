@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Display Area -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="bottom|end"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/solution_tv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAlignment="viewEnd"
+            android:textColor="#424242"
+            android:textSize="28sp" />
+
+        <TextView
+            android:id="@+id/result_tv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/initial_value"
+            android:textAlignment="viewEnd"
+            android:textColor="#000000"
+            android:textSize="60sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:rowCount="5">
+
+        <!-- Row 1 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_c"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_clear"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#D32F2F"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_open_bracket"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_bracket_open"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#333333"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_close_bracket"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_bracket_close"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#333333"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_divide"
+            style="@style/Widget.MaterialComponents.Button.UnelevatedButton"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_divide"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            app:backgroundTint="#FDD835"
+            app:cornerRadius="45dp" />
+
+        <!-- Row 2 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_7"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_7"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#424242"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_8"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_8"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#424242"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_9"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_9"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#424242"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_multiply"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_multiply"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            app:backgroundTint="#FDD835"
+            app:cornerRadius="45dp" />
+
+        <!-- Row 3 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_4"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_4"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#424242"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_5"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_5"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#424242"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_6"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_6"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#424242"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_plus"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_plus"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            app:backgroundTint="#FDD835"
+            app:cornerRadius="45dp" />
+
+        <!-- Row 4 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_1"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_1"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#424242"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_2"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_2"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#424242"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_3"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_3"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#424242"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_minus"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_minus"
+            android:textStyle="bold"
+            android:textSize="22sp"
+            app:backgroundTint="#FDD835"
+            app:cornerRadius="45dp" />
+
+        <!-- Row 5 -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_ac"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_all_clear"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            app:backgroundTint="#212121"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_0"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_0"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#424242"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_dot"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_dot"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            app:backgroundTint="#424242"
+            app:cornerRadius="45dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_equal"
+            android:layout_width="0dp"
+            android:layout_height="90dp"
+            android:layout_columnWeight="1"
+            android:layout_margin="4dp"
+            android:text="@string/btn_equal"
+            android:textStyle="bold"
+            android:textSize="24sp"
+            app:backgroundTint="#1E88E5"
+            app:cornerRadius="45dp" />
+
+    </GridLayout>
+
+</LinearLayout>
